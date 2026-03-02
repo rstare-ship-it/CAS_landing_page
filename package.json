@@ -1,0 +1,12 @@
+{
+  "name": "cas-landing-page",
+  "version": "1.0.0",
+  "description": "Contractor Advisory Services landing page for ServiceTitan",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx serve -s . -l 3000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,345 @@
+/* ServiceTitan brand colors - https://brand.servicetitan.com/core-product/colors */
+:root {
+  --titan-blue: #0265DC;
+  --titan-blue-hover: #1B5ABE;
+  --skyline: #6DBAF8;
+  --skyline-light: #E8F4FE;
+  --darkest: #17191C;
+  --dark: #22252A;
+  --surrender: #FFFFFF;
+  --grey-1: #F5F5F5;
+  --grey-2: #EEEEEE;
+  --grey-5: #949596;
+  --grey-7: #606162;
+  --green: #49CC93;
+  --critical: #E24F4F;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dark);
+  background: var(--surrender);
+}
+
+/* Header - ServiceTitan style */
+.site-header {
+  background: var(--surrender);
+  border-bottom: 1px solid var(--grey-2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--titan-blue);
+  text-decoration: none;
+}
+
+.logo:hover {
+  color: var(--titan-blue-hover);
+}
+
+.product-badge {
+  font-size: 0.875rem;
+  color: var(--grey-7);
+  font-weight: 500;
+}
+
+.nav {
+  margin-left: auto;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.nav a:hover {
+  color: var(--titan-blue);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--darkest) 0%, var(--dark) 100%);
+  color: var(--surrender);
+  padding: 4rem 1.5rem 5rem;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.hero-tagline {
+  font-size: 1.25rem;
+  color: var(--skyline);
+  margin: 0 0 1rem;
+  font-weight: 500;
+}
+
+.hero-mission {
+  font-size: 1.0625rem;
+  color: var(--grey-2);
+  margin: 0 0 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background: var(--titan-blue);
+  color: var(--surrender);
+}
+
+.btn-primary:hover {
+  background: var(--titan-blue-hover);
+  color: var(--surrender);
+}
+
+/* Sections */
+.section {
+  padding: 3.5rem 1.5rem;
+}
+
+.section-alt {
+  background: var(--grey-1);
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--darkest);
+  margin: 0 0 1rem;
+}
+
+.lead {
+  font-size: 1.125rem;
+  color: var(--dark);
+  margin: 0 0 1.25rem;
+}
+
+.bullet-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.bullet-list li {
+  margin-bottom: 0.5rem;
+}
+
+.section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Grid & cards */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-two {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: var(--surrender);
+  border: 1px solid var(--grey-2);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--darkest);
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--titan-blue);
+}
+
+.card .bullet-list {
+  margin-bottom: 0;
+}
+
+/* Training tiers */
+.training-tiers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.tier {
+  background: var(--skyline-light);
+  border: 1px solid var(--skyline);
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.tier-hours {
+  font-weight: 600;
+  color: var(--darkest);
+}
+
+.tier-price {
+  color: var(--titan-blue);
+  font-weight: 600;
+}
+
+/* Tools section */
+.tools-section .lead {
+  margin-bottom: 1.5rem;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tool-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+  padding: 1.25rem;
+  background: var(--surrender);
+  border: 2px solid var(--titan-blue);
+  border-radius: 8px;
+  color: var(--titan-blue);
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tool-card:hover {
+  background: var(--titan-blue);
+  color: var(--surrender);
+}
+
+.tool-card[data-coming-soon]::after {
+  content: ' (coming soon)';
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.tool-card[data-coming-soon]:hover {
+  pointer-events: none;
+  cursor: default;
+}
+
+.tools-note {
+  font-size: 0.875rem;
+  color: var(--grey-7);
+}
+
+.tools-note code {
+  background: var(--grey-2);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+/* CTA section */
+.section-cta {
+  background: linear-gradient(135deg, var(--skyline-light) 0%, var(--surrender) 100%);
+}
+
+.numbered-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.numbered-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--darkest);
+  color: var(--grey-5);
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    margin-left: 0;
+  }
+
+  .hero {
+    padding: 3rem 1rem 4rem;
+  }
+
+  .section {
+    padding: 2.5rem 1rem;
+  }
+}
