@@ -1165,3 +1165,107 @@ a { color: inherit; }
 .tools-grid .tool-card:nth-child(3) { transition-delay: 0.16s; }
 .tools-grid .tool-card:nth-child(4) { transition-delay: 0.24s; }
 .tools-grid .tool-card:nth-child(5) { transition-delay: 0.32s; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tools-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .engage-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .nav-hamburger-btn { display: flex; }
+  .mobile-menu { display: flex; }
+
+  .hero-corner-left,
+  .hero-corner-right,
+  .hero-location,
+  .hero-scroll { display: none; }
+
+  .hero h1 {
+    font-size: clamp(3rem, 14vw, 5rem);
+  }
+
+  .section-header {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .info-bar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .serve-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .engage-grid { grid-template-columns: 1fr; }
+  .tools-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .hero-ctas { flex-direction: column; gap: 1rem; }
+  .hero-ctas a { text-align: center; }
+}
+
+/* ---- REDUCED MOTION ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .anim-fade,
+  .anim-fade-up,
+  .anim-fade-left {
+    opacity: 1;
+    transform: none;
+  }
+
+  .anim-reveal .hero-line,
+  .anim-reveal > * {
+    transform: none;
+  }
+
+  .anim-line-draw line {
+    stroke-dashoffset: 0;
+  }
+
+  .anim-scale-x,
+  .anim-scale-x-right {
+    transform: scaleX(1);
+  }
+
+  .image-curtain {
+    transform: translateX(100%);
+  }
+
+  .hero-cursor-glow {
+    display: none;
+  }
+
+  .blob {
+    animation: none;
+  }
+}
