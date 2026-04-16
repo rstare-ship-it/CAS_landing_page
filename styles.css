@@ -1077,3 +1077,91 @@ a { color: inherit; }
   margin: 0;
 }
 .footer-muted { color: rgba(138,125,107,0.25) !important; }
+
+/* ---- ANIMATIONS ---- */
+.anim-fade {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+.anim-fade.in-view { opacity: 1; }
+
+.anim-fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.anim-fade-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.anim-fade-left {
+  opacity: 0;
+  transform: translateX(-16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.anim-fade-left.in-view {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.anim-reveal {
+  overflow: hidden;
+}
+.anim-reveal .hero-line {
+  transform: translateY(110%);
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.anim-reveal.in-view .hero-line {
+  transform: translateY(0);
+}
+.anim-reveal.in-view .hero-line-2 {
+  transition-delay: 0.15s;
+}
+
+.anim-reveal > *:not(.hero-line) {
+  transform: translateY(105%);
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.anim-reveal.in-view > *:not(.hero-line) {
+  transform: translateY(0);
+}
+
+.anim-line-draw line {
+  stroke-dasharray: 800;
+  stroke-dashoffset: 800;
+  transition: stroke-dashoffset 3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.anim-line-draw.in-view line {
+  stroke-dashoffset: 0;
+}
+
+.anim-scale-x {
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.anim-scale-x.in-view { transform: scaleX(1); }
+
+.anim-scale-x-right {
+  transform-origin: right;
+  transform: scaleX(0);
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.anim-scale-x-right.in-view { transform: scaleX(1); }
+
+/* Stagger children */
+.services-grid .service-card:nth-child(2) { transition-delay: 0.1s; }
+.services-grid .service-card:nth-child(3) { transition-delay: 0.2s; }
+.services-grid .service-card:nth-child(4) { transition-delay: 0.3s; }
+.services-grid .service-card:nth-child(5) { transition-delay: 0.4s; }
+.services-grid .service-card:nth-child(6) { transition-delay: 0.5s; }
+
+.engage-grid .engage-card:nth-child(2) { transition-delay: 0.1s; }
+.engage-grid .engage-card:nth-child(3) { transition-delay: 0.2s; }
+.engage-grid .engage-card:nth-child(4) { transition-delay: 0.3s; }
+
+.tools-grid .tool-card:nth-child(2) { transition-delay: 0.08s; }
+.tools-grid .tool-card:nth-child(3) { transition-delay: 0.16s; }
+.tools-grid .tool-card:nth-child(4) { transition-delay: 0.24s; }
+.tools-grid .tool-card:nth-child(5) { transition-delay: 0.32s; }
