@@ -567,3 +567,113 @@ a { color: inherit; }
   33% { transform: translate(15px, -10px); }
   66% { transform: translate(-10px, 15px); }
 }
+
+/* ---- SERVICES SECTION ---- */
+.section-services {
+  padding: clamp(5rem, 10vw, 9rem) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+}
+.service-card {
+  background: rgba(250,248,245,0.02);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  transition: background 0.4s, transform 0.3s, border-color 0.3s;
+  border: 1px solid transparent;
+}
+.service-card:hover {
+  background: rgba(250,248,245,0.04);
+  border-color: rgba(201,168,76,0.15);
+  transform: translateY(-2px);
+}
+.service-card-bg {
+  display: none;
+}
+.service-icon {
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+}
+.service-card:hover .service-icon { opacity: 1; }
+.service-card-content { position: relative; z-index: 1; }
+.service-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.6rem;
+  gap: 1rem;
+}
+.service-card-header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--text);
+  font-weight: 400;
+  margin: 0;
+}
+.service-price {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+.service-card-content p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.services-footer {
+  padding-top: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  margin-top: 1px;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.services-footer p {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0;
+}
+.services-footer a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  transition: gap 0.3s;
+}
+.services-footer a:hover { gap: 18px; }
+.services-footer a:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+.footer-link-line {
+  display: inline-block;
+  width: 32px; height: 1px;
+  background: var(--gold);
+}
