@@ -677,3 +677,195 @@ a { color: inherit; }
   width: 32px; height: 1px;
   background: var(--gold);
 }
+
+/* ---- QUOTE ---- */
+.section-quote {
+  background: var(--bg2);
+  padding: clamp(5rem, 10vw, 9rem) 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.quote-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+.quote-inner blockquote {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3.5vw, 2.6rem);
+  color: var(--text);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.quote-attr {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 2rem 0 0;
+}
+.quote-line-svg {
+  display: block;
+  width: 100%;
+  height: 2px;
+  color: rgba(201,168,76,0.25);
+}
+.quote-line-svg:first-child { margin-bottom: 3.5rem; }
+.quote-line-svg:last-child { margin-top: 3.5rem; }
+
+/* ---- WHO WE SERVE (dual image strip) ---- */
+.section-serve {
+  padding: 0;
+  background: var(--bg);
+}
+.serve-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+}
+.serve-panel {
+  background: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+.serve-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+.serve-image img {
+  width: 100%; height: 130%;
+  object-fit: cover;
+  filter: brightness(0.45) saturate(0.8);
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+.serve-panel:hover .serve-image img {
+  transform: scale(1.03);
+  filter: brightness(0.55) saturate(0.85);
+}
+.serve-image-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(12,11,10,0.85) 100%);
+  z-index: 2;
+}
+
+.image-curtain {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--bg);
+  z-index: 3;
+  transform: translateX(0);
+  transition: transform 2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.image-curtain.revealed {
+  transform: translateX(100%);
+}
+
+.serve-caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 1.5rem 2rem;
+  z-index: 4;
+}
+.serve-caption-label {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+.serve-caption p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: rgba(250,248,245,0.6);
+  margin: 0;
+  max-width: 360px;
+}
+
+/* ---- APPROACH ---- */
+.section-approach {
+  padding: clamp(5rem, 10vw, 9rem) 0;
+  position: relative;
+  overflow: hidden;
+}
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 5rem;
+  align-items: start;
+}
+.approach-list { display: flex; flex-direction: column; }
+.approach-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.approach-label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+.approach-value {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  text-align: right;
+}
+.approach-contact {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-light);
+}
+.approach-contact-label {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--text);
+  font-weight: 400;
+  margin: 0 0 0.75rem;
+}
+.approach-contact-detail {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0.3rem 0;
+}
+
+.approach-image {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+}
+.approach-image img {
+  width: 100%; height: 130%;
+  object-fit: cover;
+  filter: brightness(0.5) saturate(0.85);
+}
+.approach-image-gradient {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 60%, rgba(12,11,10,0.8) 100%);
+}
+.approach-image-cta {
+  position: absolute;
+  bottom: 2rem; left: 2rem; right: 2rem;
+  z-index: 4;
+}
