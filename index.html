@@ -4,162 +4,469 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contractor Advisory Services | ServiceTitan</title>
+  <meta name="description" content="ServiceTitan's elite consulting team. Deep product expertise, industry knowledge, and high-impact engagements for the most complex contractors." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="logo">ServiceTitan</a>
-      <span class="product-badge">Contractor Advisory Services</span>
-      <nav class="nav">
-        <a href="#who-we-are">Who We Are</a>
-        <a href="#what-we-do">What We Do</a>
-        <a href="#offerings">Offerings</a>
-        <a href="#tools">Tools &amp; Apps</a>
-        <a href="#engage">Get in Touch</a>
-      </nav>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Nav -->
+  <nav class="site-nav" id="siteNav">
+    <div class="nav-solid-bg"></div>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <div class="logo-lockup">
+          <span class="logo-text-top">CONTRACTOR</span>
+          <div class="logo-center-row">
+            <div class="logo-rule"></div>
+            <svg class="st-helmet" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M14.13 35.4c0 0 1.57.63 1.57 1.26 0 0-.09.47-.63.47-.53 0-1.26-.84-1.26-1.26 0-.42.32-.47.32-.47Z" fill="currentColor"/>
+              <path d="M12.47 27.64c-.01-.03-.03-.06-.06-.07-.03-.01-.06-.02-.09 0-.31.13-.82.5-.82 1.27 0 2.82 7.61 3.14 11.73 8.19.45.55 1.13.87 1.84.85.94-.02 1.87-.07 2.69-.2.1-.02.18-.08.22-.17.04-.09.03-.2-.03-.28-5.01-7.15-14.57-5.49-15.48-9.59ZM23.38 18.8c-.49-.49-1.87-.12-2.62.52-.76.65-.46 1.08-.46 1.08.62-.88 1.59-1.23 2.14-1.3.68-.09.94-.3.94-.3Z" fill="currentColor"/>
+              <path d="M41.2 18.26c-.29-.6-.75-1.08-1.62-1.29-.87-.21-1.62-.1-2.13.34l-1.7-.58c-.19-.42-.35-.8-.47-1.13-.1-.28-.29-.51-.55-.66-1.11-.64-4.09-2.14-5.26-.6 0 0-.06.07-.14.19l-.36-.12c-.19-.66-.81-1.16-1.67-1.37-.53-.13-1.05-.1-1.49.06-.32.12-.33.48-.01.6l1.36.48c.31.11.47.45.36.75-.11.31-.45.47-.75.36 0 0-.87-.26-1.47-.44-.32-.1-.61.19-.52.51.2.65.84 1.23 1.69 1.44.73.18 1.44.05 1.93-.31l.32.11c.02.74.59 1.62 1.13 1.94.82.49 1.57.05 2.42-.36 0 0 2.13 1.71 1.15 6.54-2.73.29-3.72 1.27-4.71 2.26-.62-.25-2.5-.37-3.5-.14.28-.28.75-.62 1.33-.84.26-.1.43-.35.43-.63 0 0 1.25-.4 1.25-.86 0-.46-1.55-.41-2.18-3.72-.1-.38-.22-.71-.81-.98 0 0-.16-.35.07-.72.24-.38.41-.55.35-.85-.06-.3-.5-.55-.5-.55v-.5c0 0-1.26-.92-1.26-2.24 0-1.32 1.71-2.9 2.18-3.36.03-.03.04-.06.03-.1-.01-.04-.03-.07-.06-.09-.6-.37-1.8-1.04-3.64-1.04-7.29-.01-8.99 6.51-10.55 9.67-.03.07-.04.15 0 .22 1.55 3.1 4.06 2.85 4.2 5.45.11 2.08-.38 2.12-.86 2.08-.32-.03-.78-.31-1.07-.5-.04-.03-.09-.03-.13 0-.04.03-.05.08-.04.12.19.57.75 1.73 2.35 1.73.82 0 1.08-.74 1.08-1.42v-2.35c0-.23-.08-.45-.25-.6-.55-.48-1.73-1.62-1.73-2.63 0-.43.29-.66.62-.66.63 0 1.24.95 1.72 2.14.11.28.27.48.41.57.02.01.05.01.07 0 .02-.02.03-.04.02-.07-.2-.69-.26-1.42-.28-1.78-.01-.14-.07-.27-.18-.36-.47-.4-1.74-1.66-1.74-3.53 0-2.53 4.03-2.32 4.84-2.25.24.84.75 1.21 1.08 1.36-1.22.45-3.97 1.35-3.97 2.91 0 1.67 2.76 1.55 2.76 1.55 0 0-.44 3.33 2.67 4.34 0 0-.48.49-2.15.49-1.56 0-2.32-.69-2.69-1.52-.02-.03-.05-.06-.09-.06-.04 0-.07.02-.09.06-.09.21-.15.6.14 1.08.46.75 1.05 1.18 1.05 2.12 0 .7-.63 1.14-.89 1.29-.02.01-.03.03-.02.05 0 .02.02.03.04.04.61.15 3.39.85 5.27 1.74.01.01.03.01.05 0 .21-.13 1.83-1.19 1.92-2.59 0 0 .12-.91-1.24-1.08 0 0 .59-.23 1.66-.23 1.06 0 2.22.86.13 5.16-.01.02 0 .05.02.06.32.2 2.7 1.72 4.22 3.19.03.03.08.05.13.05.05 0 .09-.03.12-.07.2-.26.58-.96.86-2.67.03-.16.14-.29.29-.33.91-.26 4.02-1.27 5.38-3.14 1.6-2.21 2.16-2.44 2.16-2.44 0 0 1.05-.59.61-2.14-.23-.81-1.45-2.94-2.66-5.12.28.2.61.35.98.45.73.18 1.45.07 1.96-.31.11-.07.18-.2.16-.33-.01-.13-.1-.24-.23-.29l-1.35-.47c-.33-.11-.5-.47-.38-.8v-.01c.11-.33.47-.5.8-.38l1.21.42c.12.04.25.01.35-.09.09-.08.14-.22.08-.33ZM26.95 16.59c-1.16 0-1.67-.99-1.67-.99 0 0 1.33 1.26 3.18.23 0 .01-.35.76-1.51.76ZM25.58 21.56c0 0 .46 2 1.38 2.71 0 0-.04.2-.32.2-.29 0-.84-.46-1.05-1.54-.23-1.09-.01-1.37-.01-1.37ZM21.9 15.41c-.05-.01-.09-.05-.1-.1-.2-1.47.45-3.25.45-3.25 0 0-1.56 1.26-1.5 3.28-1.33-.04-3.28.11-4.43 1.09-1.61 1.38-1.87 3.97-1.92 4.65 0 .04-.02.07-.06.09-.03.02-.07.02-.11 0-.38-.23-1.28-.99-.63-2.78.8-2.23 3.28-6.87 8.23-7.18 0 0 1.51-.06 2.54.47.03.02.06.05.06.09 0 .04-.01.08-.04.1-.42.34-1.74 1.52-2.21 3.47-.01.06-.07.09-.12.09-.05-.01-.1-.02-.16-.02ZM21.48 21.23c-1.85.33-2.51-.24-2.51-.72 0-1.46 4.21-2.6 5.4-2.62.24.36-.18.3-.35.84-.17.54-.59.72-1.2.79-.61.07-1.26.39-1.66.76-.38.35 0 .5.76.28.75-.22.84.11 1.14-.01.31-.11.03-.48.16-.55.2-.1.61.17.61.17l1.06.68c0 0-1.2.61-1.28.66-.08.05-.23.13-.23.29 0 .26.66.16.89.16.23 0 .26.37.26.37-.35.4-1.25.41-1.25.41.2.43 1.34.36 1.57.37.23.01.25.33.37.86.12.53.86.75.86.75.24.78-.71 1.01-1.33 1.01-3.65.01-3.27-4.51-3.27-4.51ZM34.33 17.29l2.61.79c0 0 .48.89-.49.63-.97-.26-1.91-.56-1.91-.56 0 0-.5-.25-.21-.86ZM31.89 17.4c-.59-.06-.17-1.01-.59-1.07-.16-.02-.2 1.07-.39.91-.38-.33-.1-1.01-.06-1.33.04-.32.19-.71-.15-.47-.34.24-.52.74-.64 1.17-.12.43.12.63.27 1.12.16.49-.14.32-.14.32-1.59-.95-.44-2.96-.44-2.96.69-1.18 1.72-.83 1.72-.83.2.07.25.19.25.44 0 .25.07.33.36.4.3.07.44.43.44 1.02.01.6-.37 1.31-.63 1.28ZM33.2 17.4c0 0-.4-.08-.27-.68.06-.2.11-.2.11-.51 0-.31.08-.67.33-.78 0 0 .42 0 .42 1.1 0 .49-.59.87-.59.87ZM33.2 27.21c0 0-1.04 1.96-2.45 1.96-.58 0-.99-.41-.99-.98 0-.57.7-2.61 3.73-2.61.72 0 1.29.13 1.29.57 0 .44-.68 1.2-1.58 1.06ZM38.6 25.02c0 0-.16 1.15-1.58 1.15-1.43 0-2.67-2.02-3.16-6.64.35.55.71 1.08.98 1.7-.02-.65.28-1.73-1.16-2.84 0 0 3.83.8 3.93 4.74 0 .68-.4 1.38-.65 1.64 0 0-.18.15-.07.37.11.22.37.17.74-.08.34-.25.95-.66.97.54ZM38.96 20.27c0 0-.99.25-2.01-.81 0 0 .4.05.5-.53 0 0 .55 1.15 1.51 1.34Z" fill="currentColor"/>
+              <path d="M22.83 22.13c0 0-.54.14-.39.89.15.75.75.77.75.77-.53-.63-.36-1.66-.36-1.66Z" fill="currentColor"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.83 32.45c1.86 1.06 5.97 2.28 6.83 4.49 0 0 .29.49-1.33.49-1.23 0-1.56-.3-2.43-1.31-1.28-1.48-3.82-2.35-3.82-3.49 0 .01.02-.58.75-.18Z" fill="currentColor"/>
+            </svg>
+            <div class="logo-rule"></div>
+          </div>
+          <span class="logo-text-bottom">ADVISORY SERVICES</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#tools">Tools</a>
+        <a href="#engage">Contact</a>
+        <a href="#engage" class="btn-sign-in"><span>Sign In</span></a>
+      </div>
+      <button class="nav-hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
-  </header>
+  </nav>
 
-  <main>
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#approach">Approach</a>
+    <a href="#tools">Tools</a>
+    <a href="#engage">Contact</a>
+    <a href="#engage" class="btn-sign-in" style="margin-top:1rem;display:inline-block"><span>Sign In</span></a>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
     <section class="hero">
-      <div class="hero-inner">
-        <h1>Contractor Advisory Services</h1>
-        <p class="hero-tagline">ServiceTitan’s special forces for complex customers and high-impact internal projects.</p>
-        <p class="hero-mission">We deliver immense value for the largest and most complex challenges and opportunities across the business.</p>
-        <a href="#who-we-are" class="btn btn-primary">Learn more</a>
-      </div>
-    </section>
+      <div class="hero-grain"></div>
+      <div class="hero-cursor-glow" id="heroCursorGlow"></div>
 
-    <section id="who-we-are" class="section section-alt">
-      <div class="container">
-        <h2>Who We Are</h2>
-        <p class="lead">An agile, customer- and solution-centric team that combines deep product knowledge with thorough industry understanding.</p>
-        <ul class="bullet-list">
-          <li>Former contractor operators and industry experts</li>
-          <li>Deep product experts and long-time Titans</li>
-          <li>Solutions Architects with product, industry, or project experience</li>
-        </ul>
-        <p>We wow contractors, partners, and internal teams with a relevant, solution-forward approach and comprehensive value realization.</p>
+      <div class="hero-corner-left anim-fade" data-delay="1.2">
+        <div class="corner-line"></div>
+        <p>ServiceTitan</p>
       </div>
-    </section>
-
-    <section id="what-we-do" class="section">
-      <div class="container">
-        <h2>What We Do</h2>
-        <p class="lead">Our scope of work includes:</p>
-        <ul class="bullet-list">
-          <li><strong>Tactical alignment</strong> with strategic company objectives</li>
-          <li><strong>Advisory</strong> on industry and product-related best practices</li>
-          <li><strong>Project-based implementation</strong></li>
-          <li><strong>Root cause analysis</strong> and cross-functional corrective actions</li>
-        </ul>
-        <p>We engage in a mix of proactive consulting services and reactive escalation resolution—focused on the largest opportunities and highest-impact work.</p>
+      <div class="hero-corner-right anim-fade" data-delay="1.2">
+        <p>Customer Success</p>
+        <p>Advisory Services</p>
       </div>
-    </section>
 
-    <section id="offerings" class="section section-alt">
-      <div class="container">
-        <h2>Offerings</h2>
-        <div class="grid grid-two">
-          <div class="card">
-            <h3>For Customers</h3>
-            <ul class="bullet-list">
-              <li><strong>Account assessments &amp; audits</strong> — Single and multi-tenant; from quick assessments (~$2.5k) to holistic audits (~$10k+)</li>
-              <li><strong>Model tenant creation</strong> — “Golden” tenant for standardization and rollouts (~6 weeks, ~$20k)</li>
-              <li><strong>Complex implementations</strong> — Inventory, Deferred Revenue, and more</li>
-              <li><strong>Custom SOWs / Change orders</strong> — Pricebook, configurable payroll, KPI design, deferred revenue cleanup (~$400/hr)</li>
-              <li><strong>Inventory implementation</strong> — End-to-end enablement (~10 weeks, ~$12k per tenant, volume discounts)</li>
-              <li><strong>Corporate-aligned model tenant build</strong> — Standardization and rapid implementation</li>
-              <li><strong>Training</strong> — Webinars, office hours, and custom instructor-led training (1:1 from 1 hr free up to 16 hr packages)</li>
-            </ul>
+      <div class="hero-content">
+        <div class="hero-title-wrap anim-reveal">
+          <h1>
+            <span class="hero-line hero-line-1">Contractor</span>
+            <em class="hero-line hero-line-2">Advisory Services</em>
+          </h1>
+        </div>
+        <div class="hero-sub anim-fade" data-delay="0.8">
+          <p class="hero-tagline">Deep product expertise meets industry knowledge. High-impact consulting for ServiceTitan's most complex contractors.</p>
+          <div class="hero-ctas">
+            <a href="#services" class="btn-primary"><span>Explore Services</span></a>
+            <a href="#engage" class="btn-ghost"><span>Get in Touch</span></a>
           </div>
-          <div class="card">
-            <h3>Internal &amp; Support</h3>
-            <ul class="bullet-list">
-              <li><strong>Enterprise onboarding assistance</strong> — Bandwidth for ENT OB backlogs</li>
-              <li><strong>Customer Journey Transformation</strong> — Tooling and process improvements Sales → Success</li>
-              <li><strong>Inventory cohort implementation</strong> — Office hours and enablement at scale</li>
-              <li><strong>Product liaison</strong> — Customer/industry feedback and Product partnership</li>
-              <li><strong>Customer training</strong> — Webinars on complex product areas</li>
-              <li><strong>Advanced technical support</strong> — Root-cause analysis for large, complex issues (after TSS/CSM/PM escalation)</li>
-            </ul>
+        </div>
+      </div>
+
+      <p class="hero-location anim-fade" data-delay="1.4">
+        <span class="location-line"></span>
+        <span>ServiceTitan &middot; Contractor Advisory Services</span>
+      </p>
+      <div class="hero-scroll anim-fade" data-delay="1.6">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Info bar -->
+    <section class="info-bar">
+      <div class="info-bar-inner">
+        <p class="anim-fade-up">Industry Experts &amp; Product Specialists</p>
+        <p class="anim-fade-up">Paid Consulting Engagements</p>
+        <p class="anim-fade-up">Enterprise &amp; Multi-Tenant Focus</p>
+        <p class="anim-fade-up">API-Powered Tools</p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-services">
+      <div class="ambient-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+      <div class="section-container">
+        <p class="section-label anim-fade-left">
+          <span class="label-line"></span>What We Do
+        </p>
+        <div class="section-header">
+          <div class="anim-reveal">
+            <h2>Our<br /><em>Services</em></h2>
+          </div>
+          <p class="section-intro anim-fade-up">Each engagement is scoped to the customer's complexity — from quick assessments to full-scale implementations. We combine deep product knowledge with real industry experience.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card anim-fade-up">
+            <div class="service-card-bg"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <div class="service-card-content">
+              <div class="service-card-header">
+                <h3>Account Assessments &amp; Audits</h3>
+                <span class="service-price">from $2.5k</span>
+              </div>
+              <p>Holistic review of ServiceTitan setup, configurations, data outliers, and unused features. Single or multi-tenant.</p>
+            </div>
+          </div>
+
+          <div class="service-card anim-fade-up">
+            <div class="service-card-bg"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="service-card-content">
+              <div class="service-card-header">
+                <h3>Model Tenant Creation</h3>
+                <span class="service-price">~$20k</span>
+              </div>
+              <p>Build a "golden" ServiceTitan account for consolidators. Compare other tenants to identify gaps and standardize operations.</p>
+            </div>
+          </div>
+
+          <div class="service-card anim-fade-up">
+            <div class="service-card-bg"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+            </div>
+            <div class="service-card-content">
+              <div class="service-card-header">
+                <h3>Inventory Implementation</h3>
+                <span class="service-price">~$12k/tenant</span>
+              </div>
+              <p>End-to-end inventory rollout: needs analysis, system design, training, and go-live support. Approximately 10 weeks.</p>
+            </div>
+          </div>
+
+          <div class="service-card anim-fade-up">
+            <div class="service-card-bg"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+            </div>
+            <div class="service-card-content">
+              <div class="service-card-header">
+                <h3>Pricebook Buildouts</h3>
+                <span class="service-price">Custom SOW</span>
+              </div>
+              <p>Single-location or centralized pricebook optimization via Enterprise Hub. Accuracy, completeness, and consistency review.</p>
+            </div>
+          </div>
+
+          <div class="service-card anim-fade-up">
+            <div class="service-card-bg"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="service-card-content">
+              <div class="service-card-header">
+                <h3>Custom Training</h3>
+                <span class="service-price">Free&ndash;$5k</span>
+              </div>
+              <p>Instructor-led sessions from 1-hour intros to 16-hour custom packages. Workflow discovery, docs, recordings, and assessments.</p>
+            </div>
+          </div>
+
+          <div class="service-card anim-fade-up">
+            <div class="service-card-bg"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <div class="service-card-content">
+              <div class="service-card-header">
+                <h3>Custom SOWs</h3>
+                <span class="service-price">~$400/hr</span>
+              </div>
+              <p>Configurable payroll, KPI/reporting design, deferred revenue cleanup, operational consulting, and more.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-footer anim-fade-up">
+          <p>Scope and pricing vary by engagement</p>
+          <a href="#engage">Request a Scope Call<span class="footer-link-line"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="section-quote">
+      <div class="ambient-glow" aria-hidden="true"></div>
+      <div class="quote-inner">
+        <svg class="quote-line-svg anim-line-draw" viewBox="0 0 800 2" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="800" y2="1" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <blockquote class="anim-fade-up">
+          &ldquo;We deliver immense value for the largest and most complex challenges and opportunities across the business.&rdquo;
+        </blockquote>
+        <p class="quote-attr anim-fade-up">&mdash; Contractor Advisory Services Mission</p>
+        <svg class="quote-line-svg anim-line-draw" viewBox="0 0 800 2" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="800" y2="1" stroke="currentColor" stroke-width="1"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Who We Serve — dual image strip -->
+    <section class="section-serve">
+      <div class="serve-grid">
+        <div class="serve-panel anim-fade-up">
+          <div class="serve-image">
+            <img src="https://images.unsplash.com/photo-1766066014237-00645c74e9c6?w=900&q=85" alt="Customer service representatives answering calls" />
+            <div class="image-curtain" aria-hidden="true"></div>
+            <div class="serve-image-overlay"></div>
+          </div>
+          <div class="serve-caption">
+            <span class="serve-caption-label">Office &amp; Dispatch</span>
+            <p>CSRs, dispatchers, and office managers running day-to-day operations in ServiceTitan.</p>
+          </div>
+        </div>
+        <div class="serve-panel anim-fade-up" style="transition-delay:0.15s">
+          <div class="serve-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=85" alt="Business owner reviewing analytics dashboard" />
+            <div class="image-curtain" aria-hidden="true"></div>
+            <div class="serve-image-overlay"></div>
+          </div>
+          <div class="serve-caption">
+            <span class="serve-caption-label">Owners &amp; Leadership</span>
+            <p>Business owners and operators making data-driven decisions with ServiceTitan reporting.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>Training &amp; Education</h2>
-        <p class="lead">Webinar series (Inventory, Project tracking, and more), plus Office Hours and custom training.</p>
-        <div class="training-tiers">
-          <div class="tier"><span class="tier-hours">1 hour</span> <span class="tier-price">Free</span></div>
-          <div class="tier"><span class="tier-hours">2 hours</span> <span class="tier-price">$800</span></div>
-          <div class="tier"><span class="tier-hours">4 hours</span> <span class="tier-price">$1,500</span></div>
-          <div class="tier"><span class="tier-hours">8 hours</span> <span class="tier-price">$2,750</span></div>
-          <div class="tier"><span class="tier-hours">16 hours</span> <span class="tier-price">$5,000</span></div>
+    <!-- Approach -->
+    <section id="approach" class="section-approach">
+      <div class="section-container">
+        <p class="section-label anim-fade-left">
+          <span class="label-line"></span>Our Approach
+        </p>
+        <div class="section-header">
+          <div class="anim-reveal">
+            <h2>Who<br /><em>We Are</em></h2>
+          </div>
+          <p class="section-intro anim-fade-up">An agile, customer- and solution-centric team that combines deep product knowledge with thorough industry understanding.</p>
         </div>
-        <p>Includes workflow discovery, custom itinerary, docs + recordings, and post-training assessment.</p>
+
+        <div class="approach-grid">
+          <div class="approach-list anim-fade-up">
+            <div class="approach-item">
+              <span class="approach-label">Background</span>
+              <span class="approach-value">Former contractor operators &amp; industry experts</span>
+            </div>
+            <div class="approach-item">
+              <span class="approach-label">Expertise</span>
+              <span class="approach-value">Deep product specialists &amp; long-time Titans</span>
+            </div>
+            <div class="approach-item">
+              <span class="approach-label">Role</span>
+              <span class="approach-value">Solutions Architects with cross-functional depth</span>
+            </div>
+            <div class="approach-item">
+              <span class="approach-label">Focus</span>
+              <span class="approach-value">Enterprise accounts &amp; multi-tenant organizations</span>
+            </div>
+            <div class="approach-item">
+              <span class="approach-label">Method</span>
+              <span class="approach-value">Proactive consulting + reactive escalation resolution</span>
+            </div>
+
+            <div class="approach-contact">
+              <p class="approach-contact-label">Scope of Work</p>
+              <p class="approach-contact-detail">Tactical alignment with strategic company objectives</p>
+              <p class="approach-contact-detail">Advisory on industry &amp; product best practices</p>
+              <p class="approach-contact-detail">Project-based implementations</p>
+              <p class="approach-contact-detail">Root cause analysis &amp; corrective actions</p>
+            </div>
+          </div>
+
+          <div class="approach-image anim-fade-up">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=85" alt="Business owner reviewing dashboard" />
+            <div class="image-curtain" aria-hidden="true"></div>
+            <div class="approach-image-gradient"></div>
+            <div class="approach-image-cta">
+              <a href="#engage" class="btn-primary"><span>Work With Us</span></a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section-alt">
-      <div class="container">
-        <h2>What We Don’t Do</h2>
-        <p class="lead">We stay focused on the largest opportunities. We generally do <em>not</em>:</p>
-        <ul class="bullet-list">
-          <li>Act as first-line escalation (we’re last resort)</li>
-          <li>Handle standard or basic training (that’s normal training / TSS / Success)</li>
-          <li>Do bug triage or troubleshooting (that’s TSS)</li>
-          <li>Take on routine data tasks</li>
-        </ul>
-      </div>
-    </section>
+    <!-- Tools -->
+    <section id="tools" class="section-tools">
+      <div class="section-container">
+        <p class="section-label anim-fade-left" style="text-align:center;justify-content:center">
+          <span class="label-line"></span>Built for Scale
+        </p>
+        <div class="anim-reveal" style="text-align:center;margin-bottom:2rem">
+          <h2 style="display:inline-block">Tools &amp;<br /><em>Applications</em></h2>
+        </div>
+        <p class="section-intro anim-fade-up" style="text-align:center;max-width:600px;margin:0 auto 3rem">Purpose-built tools to support assessments, audits, and reviews at scale.</p>
 
-    <section id="tools" class="section tools-section">
-      <div class="container">
-        <h2>Tools &amp; Apps</h2>
-        <p class="lead">Use our tools to support assessments, audits, and reviews. More tools coming soon.</p>
         <div class="tools-grid">
-          <a href="#" class="tool-card" data-coming-soon>Inventory Audits</a>
-          <a href="#" class="tool-card" data-coming-soon>Deferred Revenue Audits</a>
-          <a href="#" class="tool-card" data-coming-soon>Membership Review</a>
-          <a href="#" class="tool-card" data-coming-soon>Account Audits</a>
-          <a href="#" class="tool-card" data-coming-soon>More tools</a>
+          <a href="#" class="tool-card anim-fade-up" data-coming-soon>
+            <div class="tool-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+            </div>
+            <span class="tool-name">Inventory Audits</span>
+            <span class="tool-status">Coming Soon</span>
+          </a>
+          <a href="#" class="tool-card anim-fade-up" data-coming-soon>
+            <div class="tool-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <span class="tool-name">Deferred Revenue Audits</span>
+            <span class="tool-status">Coming Soon</span>
+          </a>
+          <a href="#" class="tool-card anim-fade-up" data-coming-soon>
+            <div class="tool-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6"/><path d="M23 11h-6"/></svg>
+            </div>
+            <span class="tool-name">Membership Review</span>
+            <span class="tool-status">Coming Soon</span>
+          </a>
+          <a href="#" class="tool-card anim-fade-up" data-coming-soon>
+            <div class="tool-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <span class="tool-name">Account Audits</span>
+            <span class="tool-status">Coming Soon</span>
+          </a>
+          <a href="#" class="tool-card anim-fade-up" data-coming-soon>
+            <div class="tool-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+            </div>
+            <span class="tool-name">More Tools</span>
+            <span class="tool-status">In Development</span>
+          </a>
         </div>
-        <p class="tools-note">Links will be updated as apps are deployed. Replace <code>#</code> with your app URLs when ready.</p>
       </div>
     </section>
 
-    <section id="engage" class="section section-cta">
-      <div class="container">
-        <h2>How to Engage CAS</h2>
-        <div class="grid grid-two">
-          <div class="card">
-            <h3>Customer-facing</h3>
-            <ol class="numbered-list">
-              <li>CSM / CS / AM (or owner) creates a <strong>CSSA ticket</strong></li>
-              <li>Internal scoping meeting with CAS</li>
-              <li>Discovery / scoping session with the customer</li>
-              <li>CAS proposes SOW and engagement plan</li>
-            </ol>
+    <!-- Engage / CTA -->
+    <section id="engage" class="section-engage">
+      <div class="ambient-glow" aria-hidden="true"></div>
+      <div class="section-container engage-inner">
+        <p class="section-label anim-fade-left" style="text-align:center;justify-content:center">
+          <span class="label-line"></span>Get Started
+        </p>
+        <div class="anim-reveal" style="text-align:center;margin-bottom:2rem">
+          <h2 style="display:inline-block">How to<br /><em>Engage CAS</em></h2>
+        </div>
+        <p class="section-intro anim-fade-up" style="text-align:center;max-width:560px;margin:0 auto 3rem">Ready to maximize your ServiceTitan investment? Here's how to get started.</p>
+
+        <div class="engage-grid">
+          <div class="engage-card anim-fade-up">
+            <span class="engage-card-number">01</span>
+            <h3>CSM Creates CSSA Ticket</h3>
+            <p>Your CSM, CS lead, or Account Manager submits a CSSA ticket in Salesforce to initiate the engagement.</p>
           </div>
-          <div class="card">
-            <h3>Internal initiatives &amp; escalations</h3>
-            <p>Scoped between the <strong>Head of Advisory Services</strong> and department leadership. Director-level+ alignment for major escalations.</p>
+          <div class="engage-card anim-fade-up">
+            <span class="engage-card-number">02</span>
+            <h3>Internal Scoping</h3>
+            <p>CAS reviews the request and conducts an internal scoping meeting to assess fit, complexity, and resources.</p>
           </div>
+          <div class="engage-card anim-fade-up">
+            <span class="engage-card-number">03</span>
+            <h3>Discovery with Customer</h3>
+            <p>We conduct a discovery/scoping session with the customer to understand their environment and goals.</p>
+          </div>
+          <div class="engage-card anim-fade-up">
+            <span class="engage-card-number">04</span>
+            <h3>SOW &amp; Engagement Plan</h3>
+            <p>CAS proposes a Statement of Work and engagement plan tailored to the customer's specific needs.</p>
+          </div>
+        </div>
+
+        <div class="engage-cta anim-fade-up" style="text-align:center;margin-top:3rem">
+          <a href="https://servicetitan.lightning.force.com/lightning/o/Case/list?filterName=00B1P000003HpWgUAK" class="btn-primary" target="_blank" rel="noopener"><span>Open CSSA Queue</span></a>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <p>Contractor Advisory Services · ServiceTitan</p>
+    <div class="footer-watermark">Advisory Services</div>
+    <svg class="footer-line-svg anim-line-draw" viewBox="0 0 800 2" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="0" y1="1" x2="800" y2="1" stroke="currentColor" stroke-width="1"/>
+    </svg>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo footer-logo-size" style="margin-bottom:1.75rem">
+            <div class="logo-lockup">
+              <span class="logo-text-top">CONTRACTOR</span>
+              <div class="logo-center-row">
+                <div class="logo-rule"></div>
+                <svg class="st-helmet" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M14.13 35.4c0 0 1.57.63 1.57 1.26 0 0-.09.47-.63.47-.53 0-1.26-.84-1.26-1.26 0-.42.32-.47.32-.47Z" fill="currentColor"/>
+                  <path d="M12.47 27.64c-.01-.03-.03-.06-.06-.07-.03-.01-.06-.02-.09 0-.31.13-.82.5-.82 1.27 0 2.82 7.61 3.14 11.73 8.19.45.55 1.13.87 1.84.85.94-.02 1.87-.07 2.69-.2.1-.02.18-.08.22-.17.04-.09.03-.2-.03-.28-5.01-7.15-14.57-5.49-15.48-9.59ZM23.38 18.8c-.49-.49-1.87-.12-2.62.52-.76.65-.46 1.08-.46 1.08.62-.88 1.59-1.23 2.14-1.3.68-.09.94-.3.94-.3Z" fill="currentColor"/>
+                  <path d="M41.2 18.26c-.29-.6-.75-1.08-1.62-1.29-.87-.21-1.62-.1-2.13.34l-1.7-.58c-.19-.42-.35-.8-.47-1.13-.1-.28-.29-.51-.55-.66-1.11-.64-4.09-2.14-5.26-.6 0 0-.06.07-.14.19l-.36-.12c-.19-.66-.81-1.16-1.67-1.37-.53-.13-1.05-.1-1.49.06-.32.12-.33.48-.01.6l1.36.48c.31.11.47.45.36.75-.11.31-.45.47-.75.36 0 0-.87-.26-1.47-.44-.32-.1-.61.19-.52.51.2.65.84 1.23 1.69 1.44.73.18 1.44.05 1.93-.31l.32.11c.02.74.59 1.62 1.13 1.94.82.49 1.57.05 2.42-.36 0 0 2.13 1.71 1.15 6.54-2.73.29-3.72 1.27-4.71 2.26-.62-.25-2.5-.37-3.5-.14.28-.28.75-.62 1.33-.84.26-.1.43-.35.43-.63 0 0 1.25-.4 1.25-.86 0-.46-1.55-.41-2.18-3.72-.1-.38-.22-.71-.81-.98 0 0-.16-.35.07-.72.24-.38.41-.55.35-.85-.06-.3-.5-.55-.5-.55v-.5c0 0-1.26-.92-1.26-2.24 0-1.32 1.71-2.9 2.18-3.36.03-.03.04-.06.03-.1-.01-.04-.03-.07-.06-.09-.6-.37-1.8-1.04-3.64-1.04-7.29-.01-8.99 6.51-10.55 9.67-.03.07-.04.15 0 .22 1.55 3.1 4.06 2.85 4.2 5.45.11 2.08-.38 2.12-.86 2.08-.32-.03-.78-.31-1.07-.5-.04-.03-.09-.03-.13 0-.04.03-.05.08-.04.12.19.57.75 1.73 2.35 1.73.82 0 1.08-.74 1.08-1.42v-2.35c0-.23-.08-.45-.25-.6-.55-.48-1.73-1.62-1.73-2.63 0-.43.29-.66.62-.66.63 0 1.24.95 1.72 2.14.11.28.27.48.41.57.02.01.05.01.07 0 .02-.02.03-.04.02-.07-.2-.69-.26-1.42-.28-1.78-.01-.14-.07-.27-.18-.36-.47-.4-1.74-1.66-1.74-3.53 0-2.53 4.03-2.32 4.84-2.25.24.84.75 1.21 1.08 1.36-1.22.45-3.97 1.35-3.97 2.91 0 1.67 2.76 1.55 2.76 1.55 0 0-.44 3.33 2.67 4.34 0 0-.48.49-2.15.49-1.56 0-2.32-.69-2.69-1.52-.02-.03-.05-.06-.09-.06-.04 0-.07.02-.09.06-.09.21-.15.6.14 1.08.46.75 1.05 1.18 1.05 2.12 0 .7-.63 1.14-.89 1.29-.02.01-.03.03-.02.05 0 .02.02.03.04.04.61.15 3.39.85 5.27 1.74.01.01.03.01.05 0 .21-.13 1.83-1.19 1.92-2.59 0 0 .12-.91-1.24-1.08 0 0 .59-.23 1.66-.23 1.06 0 2.22.86.13 5.16-.01.02 0 .05.02.06.32.2 2.7 1.72 4.22 3.19.03.03.08.05.13.05.05 0 .09-.03.12-.07.2-.26.58-.96.86-2.67.03-.16.14-.29.29-.33.91-.26 4.02-1.27 5.38-3.14 1.6-2.21 2.16-2.44 2.16-2.44 0 0 1.05-.59.61-2.14-.23-.81-1.45-2.94-2.66-5.12.28.2.61.35.98.45.73.18 1.45.07 1.96-.31.11-.07.18-.2.16-.33-.01-.13-.1-.24-.23-.29l-1.35-.47c-.33-.11-.5-.47-.38-.8v-.01c.11-.33.47-.5.8-.38l1.21.42c.12.04.25.01.35-.09.09-.08.14-.22.08-.33ZM26.95 16.59c-1.16 0-1.67-.99-1.67-.99 0 0 1.33 1.26 3.18.23 0 .01-.35.76-1.51.76ZM25.58 21.56c0 0 .46 2 1.38 2.71 0 0-.04.2-.32.2-.29 0-.84-.46-1.05-1.54-.23-1.09-.01-1.37-.01-1.37ZM21.9 15.41c-.05-.01-.09-.05-.1-.1-.2-1.47.45-3.25.45-3.25 0 0-1.56 1.26-1.5 3.28-1.33-.04-3.28.11-4.43 1.09-1.61 1.38-1.87 3.97-1.92 4.65 0 .04-.02.07-.06.09-.03.02-.07.02-.11 0-.38-.23-1.28-.99-.63-2.78.8-2.23 3.28-6.87 8.23-7.18 0 0 1.51-.06 2.54.47.03.02.06.05.06.09 0 .04-.01.08-.04.1-.42.34-1.74 1.52-2.21 3.47-.01.06-.07.09-.12.09-.05-.01-.1-.02-.16-.02ZM21.48 21.23c-1.85.33-2.51-.24-2.51-.72 0-1.46 4.21-2.6 5.4-2.62.24.36-.18.3-.35.84-.17.54-.59.72-1.2.79-.61.07-1.26.39-1.66.76-.38.35 0 .5.76.28.75-.22.84.11 1.14-.01.31-.11.03-.48.16-.55.2-.1.61.17.61.17l1.06.68c0 0-1.2.61-1.28.66-.08.05-.23.13-.23.29 0 .26.66.16.89.16.23 0 .26.37.26.37-.35.4-1.25.41-1.25.41.2.43 1.34.36 1.57.37.23.01.25.33.37.86.12.53.86.75.86.75.24.78-.71 1.01-1.33 1.01-3.65.01-3.27-4.51-3.27-4.51ZM34.33 17.29l2.61.79c0 0 .48.89-.49.63-.97-.26-1.91-.56-1.91-.56 0 0-.5-.25-.21-.86ZM31.89 17.4c-.59-.06-.17-1.01-.59-1.07-.16-.02-.2 1.07-.39.91-.38-.33-.1-1.01-.06-1.33.04-.32.19-.71-.15-.47-.34.24-.52.74-.64 1.17-.12.43.12.63.27 1.12.16.49-.14.32-.14.32-1.59-.95-.44-2.96-.44-2.96.69-1.18 1.72-.83 1.72-.83.2.07.25.19.25.44 0 .25.07.33.36.4.3.07.44.43.44 1.02.01.6-.37 1.31-.63 1.28ZM33.2 17.4c0 0-.4-.08-.27-.68.06-.2.11-.2.11-.51 0-.31.08-.67.33-.78 0 0 .42 0 .42 1.1 0 .49-.59.87-.59.87ZM33.2 27.21c0 0-1.04 1.96-2.45 1.96-.58 0-.99-.41-.99-.98 0-.57.7-2.61 3.73-2.61.72 0 1.29.13 1.29.57 0 .44-.68 1.2-1.58 1.06ZM38.6 25.02c0 0-.16 1.15-1.58 1.15-1.43 0-2.67-2.02-3.16-6.64.35.55.71 1.08.98 1.7-.02-.65.28-1.73-1.16-2.84 0 0 3.83.8 3.93 4.74 0 .68-.4 1.38-.65 1.64 0 0-.18.15-.07.37.11.22.37.17.74-.08.34-.25.95-.66.97.54ZM38.96 20.27c0 0-.99.25-2.01-.81 0 0 .4.05.5-.53 0 0 .55 1.15 1.51 1.34Z" fill="currentColor"/>
+                  <path d="M22.83 22.13c0 0-.54.14-.39.89.15.75.75.77.75.77-.53-.63-.36-1.66-.36-1.66Z" fill="currentColor"/>
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M13.83 32.45c1.86 1.06 5.97 2.28 6.83 4.49 0 0 .29.49-1.33.49-1.23 0-1.56-.3-2.43-1.31-1.28-1.48-3.82-2.35-3.82-3.49 0 .01.02-.58.75-.18Z" fill="currentColor"/>
+                </svg>
+                <div class="logo-rule"></div>
+              </div>
+              <span class="logo-text-bottom">ADVISORY SERVICES</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Deep product expertise meets industry knowledge. High-impact consulting for ServiceTitan's most complex contractors.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Navigate</p>
+          <a href="#services">Services</a>
+          <a href="#approach">Approach</a>
+          <a href="#tools">Tools &amp; Apps</a>
+          <a href="#engage">Engage CAS</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Resources</p>
+          <a href="https://servicetitan.atlassian.net/wiki/spaces/CAS/overview" target="_blank" rel="noopener">CAS Confluence</a>
+          <a href="https://servicetitan.lightning.force.com/lightning/o/Case/list?filterName=00B1P000003HpWgUAK" target="_blank" rel="noopener">CSSA Queue</a>
+          <a href="https://brand.servicetitan.com" target="_blank" rel="noopener">Brand Guidelines</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Team</p>
+          <p class="footer-detail">Contractor Advisory Services</p>
+          <p class="footer-detail">Customer Success Organization</p>
+          <p class="footer-detail">ServiceTitan</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ServiceTitan &middot; Contractor Advisory Services</p>
+        <p class="footer-muted">Internal Use</p>
+      </div>
     </div>
   </footer>
 
